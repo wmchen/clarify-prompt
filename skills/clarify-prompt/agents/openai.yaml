@@ -1,0 +1,4 @@
+interface:
+  display_name: "提示词访谈"
+  short_description: "用多轮短问答理清模糊想法，整理成结构化提示词，确认后再执行"
+  default_prompt: "请用 $clarify-prompt 帮我理清一个想法，每次先问一个关键问题，整理成正式提示词，等我确认后再执行。"
